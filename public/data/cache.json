@@ -31723,6 +31723,55 @@
         "गिफ्ट्स एल्बम"
       ]
     },
+    "5eff2a11-fb4b-4961-a42b-513c5d34d831": {
+      "MediaID": "5eff2a11-fb4b-4961-a42b-513c5d34d831",
+      "Name": "जीवन का आभार",
+      "Category": "Video",
+      "ContentSource": "Timeless Today",
+      "Description": "\u003cp\u003e\u003cstrong\u003eसंदेश \u0026ndash; TimelessToday ऐप पर एक साप्ताहिक हिंदी कार्यक्रम\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003e\u0026lsquo;संदेश\u0026rsquo; एक साप्ताहिक हिंदी कार्यक्रम है। जिसके हर एपिसोड में प्रेम रावत जी के एक ईवेंट को दिखाया जाता है ताकि लोग उनके संदेश से प्रेरणा और मार्गदर्शन प्राप्त करें।\u003c/p\u003e\n\u003cp\u003eइस एपिसोड में चंडीगढ़, भारत में आयोजित एक कार्यक्रम को प्रस्तुत किया गया है। इसमें प्रेम रावत जी ने जीवन में आत्मज्ञान, अनुभव और आभार के महत्व को समझाया है। उम्मीद है कि यह एपिसोड दर्शकों को पसंद आएगा।\u003c/p\u003e\n\n\n\u003cp\u003eअगले एपिसोड में 60 वीं वर्षगांठ पर नई दिल्ली में आयोजित ऐतिहासिक गुरु पूजा ईवेंट का एक सत्र दिखाया जायेगा।\u003c/p\u003e",
+      "Duration": 3588000000000,
+      "Language": "hi-IN",
+      "ClickURL": "https://www.timelesstoday.tv/hi/home/product/5eff2a11-fb4b-4961-a42b-513c5d34d831",
+      "PublishYear": 2026,
+      "PublishMonth": 11,
+      "PublishDay": 25,
+      "ThumbnailURL": "https://images.timelesstoday.tv/img26/sandesh/Sandesh_Episode_3_Jeevan_Ke_Liye_Abhar_Thumbanil.jpg?format=auto",
+      "AudioOnly": false,
+      "LoginRequired": true,
+      "Tags": [
+        "जीवन का आभार",
+        "jeevan ka aabhaar",
+        "संदेश",
+        "sandesh",
+        "weekly hindi program",
+        "साप्ताहिक हिंदी कार्यक्रम",
+        "saptahik hindi karyakram",
+        "chandigarh, india",
+        "चंडीगढ़, भारत",
+        "chandigarh, bharat",
+        "self-knowledge",
+        "आत्मज्ञान",
+        "aatmagyan",
+        "personal experience",
+        "व्यक्तिगत अनुभव",
+        "vyaktigat anubhav",
+        "gratitude for life",
+        "जीवन के प्रति आभार",
+        "jeevan ke prati aabhaar",
+        "inspiration and guidance",
+        "प्रेरणा और मार्गदर्शन",
+        "prerna aur margdarshan",
+        "new delhi",
+        "नई दिल्ली",
+        "nai dilli",
+        "historical guru puja event",
+        "ऐतिहासिक गुरु पूजा कार्यक्रम",
+        "aitihasik guru puja karyakram",
+        "60th anniversary",
+        "60वीं वर्षगांठ",
+        "60vin varshgaanth"
+      ]
+    },
     "5f4c121b-cc5f-4dca-a1cc-a971f6dab903": {
       "MediaID": "5f4c121b-cc5f-4dca-a1cc-a971f6dab903",
       "Name": "A Distinct Difference",
@@ -97535,5 +97584,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-11-29T04:28:32.533000521Z"
+  "lastUpdated": "2026-11-30T04:58:59.363560858Z"
 }
